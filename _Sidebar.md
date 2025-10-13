@@ -6,7 +6,7 @@
     <ul>
       <li><a href="https://github.com/OpenAir-Lab/capstone-project/wiki/ESP32-Subsystem">ESP32-Subsystem</a></li>
       <li><a href="https://github.com/OpenAir-Lab/capstone-project/wiki/HMI-Subsystems">HMI Subsystems</a></li>
-      <li><a href="https://github.com/OpenAir-Lab/capstone-project/wiki/Power-Subsystem">Power Subsystem</a></li>
+      <li><a href="https://github.com/OpenAir-Lab/capstone-project/wiki/Power-Subsystems">Power Subsystems</a></li>
       <li><a href="https://github.com/OpenAir-Lab/capstone-project/wiki/RF-Subsystem">RF Subsystem</a></li>
     </ul>
 </li>

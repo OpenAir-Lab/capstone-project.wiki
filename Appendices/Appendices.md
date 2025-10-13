@@ -4,6 +4,8 @@ Supplemental documentation is included in the [Documentation](https://github.com
 
 # Design Schedule
 
+All issue milestones can be linked here alongside the provided semester schedules.
+
 ## Complete Design Reviews
 
 - [Complete Design Reviews Milestone](https://github.com/OpenAir-Lab/capstone-project/milestone/)
