@@ -19,6 +19,16 @@ Taking a modular approach inspired by the prototyping systems established by com
 
 This approach allows for the use of multiple communication interfaces between interconnecting nodes. Notably, instead of a "daisy-chain" approach seen in existing prototyping systems, there is a centralized microcontroller whos communication interfaces are broken out over these standard connectors.
 
+# Requirements
+System must be capable of two-way communication
+All design material including code must be open source
+HMI shall enable user interaction of devices through peripherals  
+System PCB modules will be custom designed 
+RF features must allow for amateur repeater operation 
+Guided instructional videos must be accessible for easier interaction
+System documentation must be accessible and easily repeatable (including standard safety guidelines)
+End product must be presented as an educational kit 
+
 # Decision Analysis
 
 The concept of a Modular Arduino "Modulino" is expanded from I2C "Inter-Integrated Circuit" serial communications interfacing over SparkFun Qwiic (also known as Adafruit Stemma QT) 4-pin JST connectors to the Adafruit EYESPI 18-pin FPC connectors used in SPI Display prototyping products. 
@@ -38,6 +48,7 @@ The solution must be effective in providing experimentation materials that follo
 ### Hardware
 
 Hardware documentation must be traversible and accurate to the assembled hardware. Assembled hardware must be utilized by at least one lab activity.  
+
 
 ### Firmware Criteria
 
